@@ -30,11 +30,14 @@ document.addEventListener("DOMContentLoaded", () => {
       }
     });
 
-  document.querySelectorAll("figure.highlight").forEach((el) => {
+  // `{% highlight %}` genera figure.highlight; los bloques con ``` generan
+  // div.highlighter-rouge > div.highlight.
+  document.querySelectorAll("figure.highlight, div.highlighter-rouge > div.highlight").forEach((el) => {
     const $button = createButton();
     el.appendChild($button);
 
-    const $pre: HTMLPreElement = el.querySelector(".code pre");
+    // Con números de línea el código va en td.code; si no, en el único <pre>.
+    const $pre: HTMLPreElement = el.querySelector(".code pre") ?? el.querySelector("pre");
 
     new ClipboardJS($button, {
       text: () => {
