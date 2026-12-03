@@ -10,6 +10,13 @@ permissions:
   pages: write
   id-token: write
 
+# Un solo deploy a la vez: si llega otro push mientras uno corre, espera su
+# turno (y si se acumulan varios, solo se ejecuta el más reciente). Evita el
+# error "in progress deployment" y que un commit viejo se publique al final.
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
 jobs:
   build:
     runs-on: ubuntu-latest
