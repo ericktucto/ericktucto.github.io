@@ -49,10 +49,12 @@ document.addEventListener('DOMContentLoaded', () => {
       console.error(e);
     }
   });
-  const clipboardsvg = load("clipboard");
-  const clipboardchecksvg = load("clipboard-check");
   document.querySelectorAll("code.language-plaintext.highlighter-rouge")
     .forEach((el: HTMLElement) => {
+      // Cada código necesita sus propios SVG: un nodo solo puede estar en un
+      // lugar del DOM, y appendChild lo movería de un código al siguiente.
+      const clipboardsvg = load("clipboard");
+      const clipboardchecksvg = load("clipboard-check");
       const $span = document.createElement("span");
       const text = el.innerText;
       $span.appendChild(clipboardsvg);

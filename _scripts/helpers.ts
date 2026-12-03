@@ -22,6 +22,10 @@ export function copy(
 
   new ClipboardJS(el, { text, })
     .on('success', (evt) => {
+      // ClipboardJS copia enfocando un textarea temporal, y eso le quita el foco
+      // al contenedor (el popup de compartir solo se muestra con :focus).
+      // Se le devuelve el foco para que siga abierto hasta pulsar fuera.
+      el.closest<HTMLElement>('[tabindex]')?.focus({ preventScroll: true });
       if (onCopy) {
         onCopy(evt, $span, text());
       } else {
