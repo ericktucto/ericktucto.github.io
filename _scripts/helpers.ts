@@ -1,5 +1,5 @@
 import YouTubePlayer from 'youtube-player'
-import * as ClipboardJS from 'clipboard';
+import ClipboardJS from 'clipboard';
 import load from './icons/load';
 
 export function youtube(youtubeId: string | null | undefined) {

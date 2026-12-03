@@ -1,4 +1,4 @@
-import * as ClipboardJS from 'clipboard'
+import ClipboardJS from 'clipboard'
 import { youtube } from './helpers'
 
 function createButton(): HTMLButtonElement {
