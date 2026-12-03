@@ -5,7 +5,11 @@
     "target": "es2017",
     "lib": ["ES2017", "DOM", "DOM.Iterable"],
     "allowJs": true,
-    "moduleResolution": "node"
+    "moduleResolution": "bundler",
+    // TypeScript 6 cambió estos valores por defecto; se fijan los de TS 5
+    // para que el chequeo de tipos se comporte igual que antes.
+    "strict": false,
+    "types": ["node"]
   },
   "include": ["./_scripts/**/*.ts", "custom.d.ts"]
 }
