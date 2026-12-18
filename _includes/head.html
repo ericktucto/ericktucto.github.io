@@ -9,14 +9,14 @@
   Cada parcial genera: <title>, description, canonical, Open Graph,
   Twitter Card y JSON-LD apropiados para su tipo.
 
-  El "tipo" se decide por page.layout. Ajusta los nombres ('post', 'project')
+  El "tipo" se decide por page.layout. Ajusta los nombres ('post', 'projects')
   a como se llamen tus layouts reales en la carpeta _layouts/.
   ============================================================================
 {%- endcomment -%}
 {%- case page.layout -%}
   {%- when 'post' -%}
     {%- include templates/head/post.html -%}
-  {%- when 'project' -%}
+  {%- when 'projects' -%}
     {%- include templates/head/project.html -%}
   {%- else -%}
     {%- include templates/head/default.html -%}

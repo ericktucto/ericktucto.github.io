@@ -5,6 +5,7 @@ featured: true
 order: 2
 github: https://github.com/ericktucto/wifiqr-gtk
 title: "Comparte las redes wifi de tu PC con WiFiQR-GTK"
+description: "App de escritorio para Linux, hecha en Rust y GTK, que genera un código QR de tu red wifi para conectar el celular sin escribir la contraseña."
 slug: wifiqr-gtk
 release: "v1"
 categories: ["rust", "gtk", "qr", "application"]

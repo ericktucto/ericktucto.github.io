@@ -18,7 +18,7 @@ activedLink: projects
     {% include templates/card.html
       title=project.title
       image=card_image
-      alt_image=project.alt_image
+      alt_image=project.imageDescription
       date=project.release
       categories=project.categories
       short_description=short_description

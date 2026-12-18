@@ -5,6 +5,7 @@ featured: true
 order: 1
 github: https://github.com/ericktucto/touch
 title: "Conoce Touch: microframework PHP sobre estándares PSR"
+description: "Microframework PHP ligero basado en estándares PSR, con PHP-DI y componentes de Symfony. Crea un backend sin cargar con Laravel y organízalo a tu manera."
 slug: touch
 release: "v0.1.0"
 categories: ["php", "framework", "project", "backend"]
