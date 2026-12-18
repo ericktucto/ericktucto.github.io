@@ -9,8 +9,8 @@
 - [ ] terminar seccion series
 - [X] agregar feed RSS
 - [X] agregar footer
-- [ ] images con lazy loading
-- [ ] cargar solo los iconos necesarios
+- [X] images con lazy loading
+- [X] cargar solo los iconos necesarios
 - [ ] funcion de guardar
 - [ ] funciones para aumentar o disminuir el tamaño de la fuente
 - [ ] dark mode

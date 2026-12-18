@@ -1,12 +1,5 @@
-import YouTubePlayer from 'youtube-player'
 import ClipboardJS from 'clipboard';
 import load from './icons/load';
-
-export function youtube(youtubeId: string | null | undefined) {
-  if (youtubeId) {
-    YouTubePlayer('video', { videoId: youtubeId });
-  }
-}
 
 type onCopy = (e: ClipboardJS.Event, $span: HTMLSpanElement, text: string) => void
 

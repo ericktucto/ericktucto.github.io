@@ -1,5 +1,5 @@
 import ClipboardJS from 'clipboard'
-import { youtube } from './helpers'
+import { youtube } from './youtube'
 
 function createButton(): HTMLButtonElement {
   const $button = document.createElement("button");

@@ -211,7 +211,7 @@ activedLink: home
             {% if tech.color %}
               <span class="x-icon w-auto!" data-size="54px" data-icon="{{ tech.slug }}" style="color: {{ tech.color }};"></span>
             {% else %}
-              <img src="{{ tech.slug }}" width="54px" height="54px" />
+              <img src="{{ tech.slug }}" width="54px" height="54px" loading="lazy" decoding="async" />
             {% endif %}
             <span class="text-small leading-tight text-text-400">
               {{ tech.nombre }}

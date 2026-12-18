@@ -1,20 +1,12 @@
-const ctx = (require as any).context('./', false, /\.svg$/);
+import { createIcon, readIcons } from './svg';
 
-const icons: Record<string, string> = {};
-ctx.keys().forEach((key: string) => {
-  const name = key.replace(/^\.\//, '').replace(/\.svg$/, '');
-  icons[name] = ctx(key);
-});
+// Iconos comunes: van en main.js y se descargan en todas las páginas.
+// Los que solo usa el inicio están en ./home y los carga home.ts.
+const icons = readIcons((require as any).context('./', false, /\.svg$/));
 
-export default function (icon: string, size: string = '24px') {
-  const wrapper = document.createElement('span');
-  wrapper.innerHTML = icons[icon];
-  const i = wrapper.querySelector('svg');
-  if (!i) {
-    console.log("Hola erick", i, icon)
+export default function (icon: string, size?: string) {
+  if (!icons[icon]) {
+    throw new Error(`No existe el icono "${icon}" en _scripts/icons`);
   }
-  i.classList.add('inline-block');
-  i.style.width = size;
-  i.style.height = size;
-  return i;
+  return createIcon(icons[icon], size);
 }
