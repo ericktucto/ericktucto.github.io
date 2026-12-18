@@ -3,7 +3,7 @@ layout: post
 title: 'Cree una aplicación con Rust y GTK para compartir redes wifi'
 categories: ['rust', 'gtk']
 videoId: 'zdUhljHZVvo'
-image: https://i.ytimg.com/vi/zdUhljHZVvo/sddefault.jpg
+image: https://cdn.stixcode.icu/ericktucto.com/blog/aplicacion-con-rust-y-gtk-comparte-redes-wifi/cover-16x9.webp
 alt_image: 'Aplicacion WifiGTK en el centro de un escritorio'
 dateModified: '2025-05-22'
 activedLink: history

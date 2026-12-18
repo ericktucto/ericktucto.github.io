@@ -2,7 +2,7 @@
 layout: post
 title: 'Cómo procesar webhooks masivos sin saturar tu servidor'
 categories: ['backend', 'arquitectura']
-image: /assets/img/posts/post-3.webp
+image: https://cdn.stixcode.icu/ericktucto.com/blog/como-procesar-webhooks-masivos-sin-saturar-tu-servidor/cover-16x9.webp
 alt_image: 'Ilustración vectorial donde un gran volumen de correos electrónicos y mensajes ingresan a un servidor central, se organizan en una cola de procesamiento y llegan uno a uno a la computadora de una persona.'
 dateModified: '2026-07-27'
 activedLink: history

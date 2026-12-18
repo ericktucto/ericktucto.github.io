@@ -3,7 +3,7 @@ layout: post
 title: 'Nuevo aspecto a mi web'
 categories: ['changelog']
 videoId: '8KCEQpg65aw'
-image: https://i.postimg.cc/J0383Xdc/web.jpg
+image: https://cdn.stixcode.icu/ericktucto.com/blog/nuevo-aspecto-a-mi-web/cover-16x9.webp
 alt_image: 'Mouse haciendo click en pagina web'
 dateModified: '2025-05-19'
 activedLink: history

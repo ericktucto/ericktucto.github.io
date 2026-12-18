@@ -8,7 +8,7 @@ title: "Comparte las redes wifi de tu PC con WiFiQR-GTK"
 slug: wifiqr-gtk
 release: "v1"
 categories: ["rust", "gtk", "qr", "application"]
-image: https://i.ytimg.com/vi/zdUhljHZVvo/sddefault.jpg
+image: https://cdn.stixcode.icu/ericktucto.com/projects/wifiqr-gtk/cover-16x9.webp
 imageDescription: 'La app WiFiQR-GTK abierta mostrando un QR para acceder a una red wifi'
 activedLink: projects
 excerpt_separator: <!--more-->
