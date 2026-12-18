@@ -5,9 +5,11 @@ import load from './icons/load';
 import ClipboardJS from 'clipboard';
 import { copy } from './helpers';
 import { loadForm } from './src/contact';
+import { loadFontSize } from './src/font-size';
 
 document.addEventListener('DOMContentLoaded', () => {
   loadForm()
+  loadFontSize()
   const activedLink = (document.querySelector("#links") as HTMLElement).dataset.actived
 
   document.querySelectorAll("#links a[data-link]").forEach((a: HTMLAnchorElement) => {

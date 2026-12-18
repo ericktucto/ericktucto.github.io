@@ -25,6 +25,15 @@
 <!-- Fuentes -->
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+{% if page.layout == 'post' or page.layout == 'projects' -%}
+<script>
+  // main.js es diferido: aplicar aquí el tamaño de letra guardado evita el salto al cargar.
+  try {
+    const fontSize = localStorage.getItem('font-size');
+    if (fontSize) document.documentElement.dataset.fontSize = fontSize;
+  } catch (e) {}
+</script>
+{%- endif %}
 <!-- Estilos y assets -->
 <link rel="stylesheet" href="{{ "/assets/css/main.css" | relative_url }}">
 <link rel="shortcut icon" type="image/x-icon" href="{{ '/favicon.ico' | relative_url }}">

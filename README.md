@@ -12,5 +12,5 @@
 - [X] images con lazy loading
 - [X] cargar solo los iconos necesarios
 - [ ] funcion de guardar
-- [ ] funciones para aumentar o disminuir el tamaño de la fuente
+- [X] funciones para aumentar o disminuir el tamaño de la fuente
 - [ ] dark mode

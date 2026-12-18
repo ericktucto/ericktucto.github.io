@@ -125,22 +125,37 @@ code, pre, figure.highlight {
   list-style: disc;
   padding-left: 1.5rem;
 }
+/* Tamaño de letra del lector: el nivel vive en <html data-font-size>. El nivel 0
+   no tiene regla; cada uso lleva su valor por defecto en var(--font-scale, 1). */
+html[data-font-size="-1"] { --font-scale: 0.875; }
+html[data-font-size="1"] { --font-scale: 1.125; }
+html[data-font-size="2"] { --font-scale: 1.25; }
+html[data-font-size="3"] { --font-scale: 1.5; }
+
+/* Los títulos usan rem: se multiplican por la escala para mantener la proporción
+   con el texto del artículo. En pantallas angostas el crecimiento tiene un tope en vw
+   (nunca por debajo del tamaño normal) para que una palabra larga como "microframework"
+   quepa sin partirse; los topes también conservan h1 > h2 > h3 > texto. overflow-wrap
+   queda como red de seguridad por si aun así una palabra no cabe. */
 .post-content h1 {
-  font-size: 2rem;
+  font-size: min(calc(2rem * var(--font-scale, 1)), max(2rem, 10vw));
+  overflow-wrap: break-word;
   font-weight: bold;
   margin-top: 2rem;
   margin-bottom: 1rem;
 }
 
 .post-content h2 {
-  font-size: 1.5rem;
+  font-size: min(calc(1.5rem * var(--font-scale, 1)), max(1.5rem, 9vw));
+  overflow-wrap: break-word;
   font-weight: bold;
   margin-top: 1.75rem;
   margin-bottom: 0.75rem;
 }
 
 .post-content h3 {
-  font-size: 1.25rem;
+  font-size: min(calc(1.25rem * var(--font-scale, 1)), max(1.25rem, 8vw));
+  overflow-wrap: break-word;
   font-weight: bold;
   margin-top: 1.5rem;
   margin-bottom: 0.5rem;
