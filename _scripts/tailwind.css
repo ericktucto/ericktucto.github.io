@@ -13,6 +13,24 @@
 
   --profile-morph: profile-morph 9s ease-in-out infinite;
 
+  --btn-bg: var(--color-brand);
+  --btn-text: var(--color-text-100);
+  --btn-hover-bg: var(--color-brand-hover);
+  --btn-disabled-bg: #a3a394;
+  --btn-disabled-text: #e8e8db;
+
+  --br-margin-x: 16px;
+
+  --text-title: clamp(2rem, 1.5rem + 2.5vw, 3rem);
+  --text-subtitle: clamp(1.5rem, 1.25rem + 1.25vw, 2rem);
+  --text-middle: clamp(1.125rem, 1.05rem + 0.35vw, 1.25rem);
+  --text-paragraph: clamp(1rem, 0.97rem + 0.15vw, 1.0625rem);
+  --text-small: clamp(0.8125rem, 0.78rem + 0.16vw, 0.875rem);
+}
+
+/* static: Tailwind solo emite las variables que ve usadas en las plantillas, y
+   variables.sass y el tema oscuro leen estos colores desde otro archivo. */
+@theme static {
   /* Azul pizarra: menos saturado, no compite con el crema */
   --color-primary-100: #4a8bb5;
   --color-primary-200: #2d6b93;
@@ -26,25 +44,12 @@
   --color-neutral-100: #8a8a78;
   --color-neutral-200: #6b6b5c;
 
-
-
-  --bg-dark-100: #2C3E50;
-  --bg-dark-200: #3d4f61;
-  --bg-dark-300: #57687c;
-
-  --btn-bg: var(--color-primary-300);
-  --btn-text: var(--color-text-100);
-  --btn-hover-bg: var(--color-primary-200);
-  --btn-disabled-bg: #a3a394;
-  --btn-disabled-text: #e8e8db;
-
-  --br-margin-x: 16px;
-
-  --text-title: clamp(2rem, 1.5rem + 2.5vw, 3rem);
-  --text-subtitle: clamp(1.5rem, 1.25rem + 1.25vw, 2rem);
-  --text-middle: clamp(1.125rem, 1.05rem + 0.35vw, 1.25rem);
-  --text-paragraph: clamp(1rem, 0.97rem + 0.15vw, 1.0625rem);
-  --text-small: clamp(0.8125rem, 0.78rem + 0.16vw, 0.875rem);
+  /* Fondos sólidos con texto claro encima. Los primary-* sirven de color de texto y
+     de borde, y en oscuro se aclaran; estos conservan el azul oscuro en ambos temas. */
+  --color-navbar: #1e4d6b;
+  --color-brand: #1e4d6b;
+  --color-brand-hover: #2d6b93;
+  --color-accent-solid: #c0563e;
 
   --color-text-100: #ECF0F1;
   --color-text-200: #ced1d2;
@@ -57,8 +62,35 @@
   --color-surface-300: #D9D9C2;
 }
 
+/* Tema oscuro: <html data-theme> siempre trae el tema ya resuelto (ver head.html).
+   Va sin @layer: así le gana a @layer theme sin depender de la especificidad.
+   text-100 no cambia: es siempre texto sobre un fondo sólido oscuro. */
+html[data-theme="dark"] {
+  color-scheme: dark;
+  color: var(--color-text-300);
+  background-color: var(--color-surface-100);
+
+  --color-surface-100: #1f2c39;
+  --color-surface-200: #2C3E50;
+  --color-surface-300: #3d4f61;
+
+  --color-text-300: #ECF0F1;
+  --color-text-400: #ced1d2;
+  --color-text-muted: #b6c0c9;
+
+  --color-primary-100: #86bde4;
+  --color-primary-200: #9acbed;
+  --color-primary-300: #a9d4f2;
+
+  --color-accent-100: #f5a08c;
+  --color-accent-200: #5c4630;
+
+  --color-brand: #2d6b93;
+  --color-brand-hover: #24587a;
+}
+
 @utility btn-option {
-  @apply grid place-content-center bg-primary-300 text-white p-4 size-12
+  @apply grid place-content-center bg-brand text-white p-4 size-12
         hover:opacity-80 disabled:opacity-50 disabled:cursor-not-allowed
         box-border;
 }
@@ -103,17 +135,30 @@ code, pre, figure.highlight {
     -webkit-mask-image: linear-gradient(to right, transparent 0%, transparent 40%, rgba(0,0,0,.35) 60%, #000 100%);
           mask-image: linear-gradient(to right, transparent 0%, transparent 40%, rgba(0,0,0,.35) 60%, #000 100%);
 }
+/* El azul oscuro de las ondas casi no se ve sobre la página oscura: se aclara, y
+   la opacidad evita que compitan con la foto y el texto. */
+html[data-theme="dark"] .hero-bg {
+  filter: brightness(1.5) opacity(0.65);
+}
+/* Logos de _data/tecnologias.yml: color_dark es opcional y solo lo llevan los que
+   se pierden sobre la tarjeta oscura. */
+.tech-logo {
+  color: var(--tech-color);
+}
+html[data-theme="dark"] .tech-logo {
+  color: var(--tech-color-dark, var(--tech-color));
+}
 .btn-primary {
-  @apply bg-primary-300 text-white px-6 py-3 rounded-lg font-semibold transition;
+  @apply bg-brand text-white px-6 py-3 rounded-lg font-semibold transition;
 }
 .btn-primary:hover {
-  @apply bg-primary-200;
+  @apply bg-brand-hover;
 }
 .btn-outline {
   @apply border-2 border-primary-300 text-primary-300 px-6 py-3 rounded-lg font-semibold transition;
 }
 .btn-outline:hover {
-  @apply bg-primary-300 text-white;
+  @apply bg-brand text-white;
 }
 .hero svg { --wave-color: #0a5fa8; }  /* o el que quieras */
 

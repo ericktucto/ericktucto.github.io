@@ -6,10 +6,12 @@ import ClipboardJS from 'clipboard';
 import { copy } from './helpers';
 import { loadForm } from './src/contact';
 import { loadFontSize } from './src/font-size';
+import { loadTheme } from './src/theme';
 
 document.addEventListener('DOMContentLoaded', () => {
   loadForm()
   loadFontSize()
+  loadTheme()
   const activedLink = (document.querySelector("#links") as HTMLElement).dataset.actived
 
   document.querySelectorAll("#links a[data-link]").forEach((a: HTMLAnchorElement) => {

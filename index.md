@@ -65,7 +65,7 @@ activedLink: home
       {% for job in site.data.experiencia %}
       <li class="relative flex flex-col gap-5 pb-14 last:pb-0 md:flex-row md:gap-0">
         <div class="flex shrink-0 md:items-start md:w-24 md:justify-end">
-          <span class="rounded-md bg-primary-300 px-3 py-1.5 text-small
+          <span class="rounded-md bg-brand px-3 py-1.5 text-small
                        font-semibold whitespace-nowrap text-text-100">
             {{ job.badge }}
           </span>
@@ -151,9 +151,9 @@ activedLink: home
           </p>
           <div class="mt-auto flex gap-2">
             <a href="{{ project.url | relative_url }}"
-               class="flex flex-1 items-center justify-center gap-2 rounded-lg bg-primary-300
+               class="flex flex-1 items-center justify-center gap-2 rounded-lg bg-brand
                       px-4 py-2.5 text-small font-semibold text-text-100
-                      transition hover:bg-primary-200">
+                      transition hover:bg-brand-hover">
               <span>Conocer proyecto</span>
               <span class="x-icon" data-size="16px" data-icon="open-go"></span>
             </a>
@@ -175,7 +175,7 @@ activedLink: home
       <a href="/projects"
          class="inline-flex items-center gap-2 rounded-lg border-2 border-primary-300 px-6 py-3
                 text-base font-semibold text-primary-300 transition
-                hover:bg-primary-300 hover:text-text-100">
+                hover:bg-brand hover:text-text-100">
         <span>Ver todos los proyectos</span>
         <span class="x-icon" data-size="16px" data-icon="open-go"></span>
       </a>
@@ -209,7 +209,7 @@ activedLink: home
           <li class="flex flex-col items-center gap-2 text-center">
             <!-- PLACEHOLDER: reemplazar por el icono real de {{ tech.slug }} -->
             {% if tech.color %}
-              <span class="x-icon w-auto!" data-size="54px" data-icon="{{ tech.slug }}" style="color: {{ tech.color }};"></span>
+              <span class="x-icon tech-logo w-auto!" data-size="54px" data-icon="{{ tech.slug }}" style="--tech-color: {{ tech.color }};{% if tech.color_dark %} --tech-color-dark: {{ tech.color_dark }};{% endif %}"></span>
             {% else %}
               <img src="{{ tech.slug }}" width="54px" height="54px" loading="lazy" decoding="async" />
             {% endif %}
@@ -383,9 +383,9 @@ activedLink: home
             <span class="text-accent-100">*</span> Campos obligatorios
           </p>
           <button type="submit"
-                  class="flex items-center justify-center rounded-lg bg-primary-300 px-6 py-3
+                  class="flex items-center justify-center rounded-lg bg-brand px-6 py-3
                          text-base font-semibold text-text-100 transition
-                         hover:bg-primary-200 focus:outline-none focus:ring-2
+                         hover:bg-brand-hover focus:outline-none focus:ring-2
                          focus:ring-primary-100/50 focus:ring-offset-2 focus:ring-offset-surface-200">
             <span>Enviar mensaje</span>
             <span class="x-icon" data-size="16px" data-icon="send"></span>

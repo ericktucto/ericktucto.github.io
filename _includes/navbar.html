@@ -1,6 +1,6 @@
 <aside class="
     group fixed top-0 left-0 w-0 lg:w-full flex flex-col-reverse lg:grid
-    grid-cols-[1fr_auto_1fr] h-20 bg-primary-300 text-text-100
+    grid-cols-[1fr_auto_1fr] h-20 bg-navbar text-text-100
     has-checked:w-screen! has-checked:z-10 transition-[width] duration-300
     ease-in-out overflow-hidden h-screen lg:h-auto whitespace-nowrap
   ">
@@ -26,12 +26,26 @@
       </label>
     </div>
   </div>
-  <div class="grid content-center">
+  <div class="grid content-center max-lg:order-2">
     <div id="links" class="hidden lg:flex lg:gap-4 max-lg:grid max-lg:justify-items-end w-full" data-actived="{{ page.activedLink }}">
       <a data-link="home" class="nav-link" href="{{ "/" | relative_url }}">Inicio</a>
       <a data-link="projects" class="nav-link" href="{{ "/projects" | relative_url }}">Proyectos</a>
       <a data-link="blog" class="nav-link" href="{{ "/blog" | relative_url }}">Blog</a>
       <a data-link="disabled" class="nav-link" href="{{ "/#contacto" | relative_url }}">Contacto</a>
     </div>
+  </div>
+  {%- comment -%}
+    Móvil: debajo de los enlaces, solo visible (y enfocable) con el menú abierto.
+    visibility espera a que termine el ancho animado al cerrar.
+    pb-12 deja el selector justo encima de #nav-options: su caja (112px de alto, aunque
+    en la fila de arriba no haya nada visible) taparía y se comería los toques.
+    En horizontal (poca altura) ver .theme-slot en theme-switch.sass.
+  {%- endcomment %}
+  <div class="
+      theme-slot grid content-center justify-items-end lg:px-6 max-lg:px-4 max-lg:pt-2 max-lg:pb-12 max-lg:order-1
+      max-lg:invisible max-lg:group-has-checked:visible
+      max-lg:transition-[visibility] max-lg:duration-300
+    ">
+    {% include theme-switch.html %}
   </div>
 </aside>

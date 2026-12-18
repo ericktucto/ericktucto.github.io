@@ -25,6 +25,20 @@
 <!-- Fuentes -->
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<script>
+  // main.js es diferido: resolver aquí el tema evita el destello del tema equivocado al cargar.
+  // Solo se guarda una elección explícita ("light" o "dark"); sin ella manda el sistema.
+  (function () {
+    var theme;
+    try {
+      theme = localStorage.getItem('theme');
+    } catch (e) {}
+    if (theme !== 'light' && theme !== 'dark') {
+      theme = window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+    }
+    document.documentElement.dataset.theme = theme;
+  })();
+</script>
 {% if page.layout == 'post' or page.layout == 'projects' -%}
 <script>
   // main.js es diferido: aplicar aquí el tamaño de letra guardado evita el salto al cargar.

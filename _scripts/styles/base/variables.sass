@@ -1,22 +1,28 @@
 body
+  // Estos valores salen de los tokens de tailwind.css, así cambian solos con el tema
+  --accent-200: var(--color-accent-200)
+  --text-100: var(--color-text-100)
+  --text-200: var(--color-text-200)
+  --text-300: var(--color-text-300)
+  --text-400: var(--color-text-400)
+  --text-muted: var(--color-text-muted)
+  --bg-100: var(--color-surface-100)
+  --bg-200: var(--color-surface-200)
+  --bg-300: var(--color-surface-300)
+  // Estos tres azules y el acento no coinciden con los tokens de Tailwind en claro:
+  // se conservan tal cual y solo en oscuro pasan a los tokens.
   --primary-100: #1f7ab5
   --primary-200: #0059a8
   --primary-300: #004079
   --accent-100:#E74C3C
-  --accent-200:#ffe6c7
-  --text-100:#ECF0F1
-  --text-200:#ced1d2
-  --text-300: #2C2C2C
-  --text-400: #4A4A4A
-  --text-muted: #5C5C4D
-  --bg-100: #F5F5DC
-  --bg-200: #EBEBD3
-  --bg-300: #D9D9C2
-  --bg-dark-100:#2C3E50
-  --bg-dark-200:#3d4f61
-  --bg-dark-300:#57687c
   --btn-bg: var(--primary-300)
   --btn-text: var(--text-100)
   --btn-hover-bg: #0059a8
   --btn-disabled-bg: #7a91aa
   --btn-disabled-text: #dfe4e6
+
+html[data-theme="dark"] body
+  --primary-100: var(--color-primary-100)
+  --primary-200: var(--color-primary-200)
+  --primary-300: var(--color-primary-300)
+  --accent-100: var(--color-accent-100)

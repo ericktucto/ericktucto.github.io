@@ -1,0 +1,43 @@
+// Selector de tema de la barra de navegación. Va sobre el azul de la barra, que no
+// cambia con el tema, así que sus colores son fijos y no leen los tokens que sí cambian.
+.theme-switch
+  display: inline-flex
+  gap: 4px
+  padding: 4px
+  border-radius: 9999px
+  background: rgba(0, 0, 0, .25)
+  button
+    display: grid
+    place-items: center
+    width: 40px
+    height: 40px
+    padding: 0
+    border: 0
+    border-radius: 50%
+    background: transparent
+    color: var(--color-text-100)
+    cursor: pointer
+    transition: background-color .15s, color .15s
+    .x-icon
+      display: grid
+      width: auto
+    // Solo con puntero que sí hace hover: en pantallas táctiles el :hover queda pegado tras tocar
+    @media (hover: hover)
+      &:hover
+        background: rgba(255, 255, 255, .2)
+    // Además del color, la opción activa va rellena
+    &[aria-pressed="true"]
+      background: var(--color-text-100)
+      color: var(--color-navbar)
+    &:focus-visible
+      outline: 2px solid #fff
+      outline-offset: 2px
+
+// Móvil en horizontal: debajo de los enlaces ya no cabe y el primero quedaría cortado.
+// El selector pasa a la izquierda, sobre la marca (la fila de abajo mide 80px), que está libre.
+@media (width < 64rem) and (height <= 400px)
+  .theme-slot
+    position: absolute
+    left: 0
+    bottom: 80px
+    padding: 0 24px

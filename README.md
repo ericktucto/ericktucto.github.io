@@ -13,4 +13,4 @@
 - [X] cargar solo los iconos necesarios
 - [ ] funcion de guardar
 - [X] funciones para aumentar o disminuir el tamaño de la fuente
-- [ ] dark mode
+- [X] dark mode
