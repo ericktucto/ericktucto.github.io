@@ -35,7 +35,7 @@ activedLink: home
         <img
           class="relative border-primary-300 border-4 md:size-[360px] lg:size-[400px] size-[300px] animate-(--profile-morph) rounded-[30%_70%_70%_30%/30%_30%_70%_70%] justify-self-center md:justify-self-end"
           src="{{ '/assets/img/perfil_600x600.webp' | relative_url }}"
-          alt="Erick Tucto, desarrllador full stack"
+          alt="Erick Tucto, desarrollador full stack"
           fetchpriority="high"
           decoding="async"
         />

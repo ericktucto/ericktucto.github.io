@@ -33,6 +33,7 @@ exclude:
     - Gemfile.lock
     - package.json
     - package-lock.json
+    - covers.sh
 
 keep_files:
   - assets/js
