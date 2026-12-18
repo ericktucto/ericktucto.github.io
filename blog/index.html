@@ -48,31 +48,31 @@ pagination:
   </ul>
 
   {% if paginator.total_pages > 1 %}
-  <nav class="flex items-center justify-between mt-10" aria-label="Paginación">
+  <nav class="flex flex-wrap items-center justify-between gap-y-3 mt-10" aria-label="Paginación">
     {% if paginator.previous_page %}
       <a href="{{ paginator.previous_page_path | relative_url }}"
-         class="px-3 py-2 border border-primary-300 no-underline text-text-100 hover:link-arrow">← Anterior</a>
+         class="px-3 py-2 border border-primary-300 no-underline text-primary-300 transition hover:bg-brand hover:text-text-100">← Anterior</a>
     {% else %}
       <span></span>
     {% endif %}
 
-    <div class="flex gap-1">
+    <div class="flex flex-wrap gap-1 max-sm:order-last max-sm:w-full max-sm:justify-center">
       {% for page in (1..paginator.total_pages) %}
         {% if page == paginator.page %}
           <span class="px-3 py-2 font-bold text-primary-300">{{ page }}</span>
         {% elsif page == 1 %}
           <a href="{{ '/blog/' | relative_url }}"
-             class="px-3 py-2 no-underline text-text-100 hover:text-primary-300">{{ page }}</a>
+             class="px-3 py-2 no-underline text-text-400 hover:text-primary-300">{{ page }}</a>
         {% else %}
-          <a href="{{ site.pagination.permalink | replace: ':num', page | relative_url }}"
-             class="px-3 py-2 no-underline text-text-100 hover:text-primary-300">{{ page }}</a>
+          <a href="{{ site.pagination.permalink | replace: ':num', page | prepend: '/blog' | relative_url }}"
+             class="px-3 py-2 no-underline text-text-400 hover:text-primary-300">{{ page }}</a>
         {% endif %}
       {% endfor %}
     </div>
 
     {% if paginator.next_page %}
       <a href="{{ paginator.next_page_path | relative_url }}"
-         class="px-3 py-2 border border-primary-300 no-underline text-text-100 hover:link-arrow">Siguiente →</a>
+         class="px-3 py-2 border border-primary-300 no-underline text-primary-300 transition hover:bg-brand hover:text-text-100">Siguiente →</a>
     {% else %}
       <span></span>
     {% endif %}

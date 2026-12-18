@@ -23,7 +23,7 @@ activedLink: home
             a rendimiento. Resuelvo problemas complejos y optimizo
             procesos para generar impacto real.
           </p>
-          <div class="flex gap-4 mt-[20px]">
+          <div class="flex flex-wrap gap-4 mt-[20px]">
             <a href="/assets/cv.pdf" class="btn-primary flex items-center gap-2" download>
               <span class="x-icon fill-white" data-size="20px" data-icon="download-file"></span> Descargar CV
             </a>
@@ -308,7 +308,7 @@ activedLink: home
             </label>
             <input type="text" id="nombre" name="nombre" required autocomplete="name"
                    placeholder="Tu nombre"
-                   class="rounded-lg border border-surface-300 bg-surface-100 px-4 py-2.5
+                   class="w-full rounded-lg border border-surface-300 bg-surface-100 px-4 py-2.5
                           text-base text-text-300
                           placeholder:text-text-muted transition
                           focus:border-primary-300 focus:outline-none
@@ -320,7 +320,7 @@ activedLink: home
             </label>
             <input type="email" id="email" name="email" required autocomplete="email"
                    placeholder="tu@correo.com"
-                   class="rounded-lg border border-surface-300 bg-surface-100 px-4 py-2.5
+                   class="w-full rounded-lg border border-surface-300 bg-surface-100 px-4 py-2.5
                           text-base text-text-300
                           placeholder:text-text-muted transition
                           focus:border-primary-300 focus:outline-none
@@ -332,7 +332,7 @@ activedLink: home
             </label>
             <input type="text" id="empresa" name="empresa" autocomplete="organization"
                    placeholder="Nombre de tu empresa"
-                   class="rounded-lg border border-surface-300 bg-surface-100 px-4 py-2.5
+                   class="w-full rounded-lg border border-surface-300 bg-surface-100 px-4 py-2.5
                           text-base text-text-300
                           placeholder:text-text-muted transition
                           focus:border-primary-300 focus:outline-none
@@ -359,7 +359,7 @@ activedLink: home
             </label>
             <input type="text" id="asunto" name="_subject" required
                    placeholder="¿De qué se trata?"
-                   class="rounded-lg border border-surface-300 bg-surface-100 px-4 py-2.5
+                   class="w-full rounded-lg border border-surface-300 bg-surface-100 px-4 py-2.5
                           text-base text-text-300
                           placeholder:text-text-muted transition
                           focus:border-primary-300 focus:outline-none
@@ -371,7 +371,7 @@ activedLink: home
             </label>
             <textarea id="mensaje" name="mensaje" required rows="5"
                       placeholder="Cuéntame sobre tu proyecto, plazos y presupuesto estimado…"
-                      class="resize-y rounded-lg border border-surface-300 bg-surface-100 px-4 py-2.5
+                      class="w-full resize-y rounded-lg border border-surface-300 bg-surface-100 px-4 py-2.5
                              text-base leading-relaxed text-text-300
                              placeholder:text-text-muted transition
                              focus:border-primary-300 focus:outline-none
@@ -420,7 +420,7 @@ activedLink: home
                  class="flex items-center gap-3 text-base text-text-400
                         transition hover:text-primary-300">
                 <span class="x-icon text-primary-300" data-size="20px" data-icon="linkedin"></span>
-                <span>linkedin.com/in/ericktucto</span>
+                <span>linkedin.com/in/<wbr>ericktucto</span>
               </a>
             </li>
           </ul>

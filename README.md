@@ -16,6 +16,6 @@
 - [X] dark mode
 - [ ] arreglar el recuadro de compartir, se sale de la pantalla en movil
 - [X] usar los metadatos de proyectos (head.html busca el layout `project` y se llama `projects`)
-- [ ] mejorar el contraste de los enlaces azules en modo claro
-- [ ] arreglar el color de la paginacion del blog en modo claro (se vera al pasar de 6 posts)
-- [ ] arreglar el desborde horizontal del inicio en pantallas de 320px
+- [X] mejorar el contraste de los enlaces azules en modo claro
+- [X] arreglar el color de la paginacion del blog en modo claro (se vera al pasar de 6 posts)
+- [X] arreglar el desborde horizontal del inicio en pantallas de 320px

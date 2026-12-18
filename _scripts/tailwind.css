@@ -32,7 +32,7 @@
    variables.sass y el tema oscuro leen estos colores desde otro archivo. */
 @theme static {
   /* Azul pizarra: menos saturado, no compite con el crema */
-  --color-primary-100: #4a8bb5;
+  --color-primary-100: #2d6e9a;
   --color-primary-200: #2d6b93;
   --color-primary-300: #1e4d6b;
 

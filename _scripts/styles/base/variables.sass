@@ -9,9 +9,9 @@ body
   --bg-100: var(--color-surface-100)
   --bg-200: var(--color-surface-200)
   --bg-300: var(--color-surface-300)
-  // Estos tres azules y el acento no coinciden con los tokens de Tailwind en claro:
+  --primary-100: var(--color-primary-100)
+  // Estos dos azules y el acento no coinciden con los tokens de Tailwind en claro:
   // se conservan tal cual y solo en oscuro pasan a los tokens.
-  --primary-100: #1f7ab5
   --primary-200: #0059a8
   --primary-300: #004079
   --accent-100:#E74C3C
@@ -22,7 +22,6 @@ body
   --btn-disabled-text: #dfe4e6
 
 html[data-theme="dark"] body
-  --primary-100: var(--color-primary-100)
   --primary-200: var(--color-primary-200)
   --primary-300: var(--color-primary-300)
   --accent-100: var(--color-accent-100)
